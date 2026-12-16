@@ -1,0 +1,4 @@
+# Real business and lead data never goes into git
+businesses/
+__pycache__/
+.DS_Store

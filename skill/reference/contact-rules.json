@@ -1,0 +1,60 @@
+{
+  "reviewed": "2026-12-16",
+  "note": "Practical summary for B2B first contact, not legal advice. Recheck once a year or before any larger campaign.",
+  "verdicts": {
+    "ok": "Usual practice, follow the listed conditions",
+    "conditional": "Only if the listed condition is really met",
+    "needs_consent": "Not without prior consent",
+    "check": "Rule not known well enough here, look it up first"
+  },
+  "countries": {
+    "DE": {
+      "email": ["needs_consent", "Advertising email needs prior express consent, also between businesses (section 7 UWG). A published address is not consent. Asking for consent by email already counts as advertising."],
+      "linkedin": ["needs_consent", "Sales messages on LinkedIn or Xing are generally treated like advertising email. An accepted connection is not consent. Real conversation without a pitch is the safer route."],
+      "phone": ["conditional", "Calls to businesses need at least presumed consent: a concrete reason, from the business of the person called, why they would want this call. Write the reason down first. Some chambers of commerce read this more strictly."],
+      "in_person": ["ok", "Visits to business premises are usual practice. Leave when asked, respect 'no vendors' signs."],
+      "post": ["ok", "Addressed letters are generally allowed until the recipient objects. Say where the address comes from."],
+      "sources": ["https://www.ihk.de/stuttgart/f%C3%BCr-unternehmen/recht-und-steuern/wettbewerbsrecht/richtig-werben/was-ist-erlaubt-684868", "https://www.ihk-muenchen.de/ratgeber/recht/werbung-fairer-wettbewerb/marketing-per-email-telefon-brief-etc/", "https://www.it-recht-kanzlei.de/werbe-mails-xing-linkedin.html"]
+    },
+    "AT": {
+      "email": ["needs_consent", "Advertising email needs prior consent (section 174 TKG 2021). An address from the imprint is not consent."],
+      "linkedin": ["needs_consent", "Treat sales messages like email: electronic mail for direct advertising needs consent."],
+      "phone": ["needs_consent", "Advertising calls need prior consent. This is stricter than in Germany."],
+      "in_person": ["ok", "Visits to business premises are usual practice. Leave when asked."],
+      "post": ["ok", "Addressed letters are generally allowed until the recipient objects."],
+      "sources": ["https://www.wko.at/internetrecht/e-mail-fax-telefonwerbung-telekommunikationsgesetz-detail"]
+    },
+    "CH": {
+      "email": ["conditional", "Mass advertising email needs prior consent, also between businesses (Art. 3 para. 1 lit. o UWG). Only a truly individual email to a hand-picked recipient may fall outside this, and the limit is disputed."],
+      "linkedin": ["conditional", "Individual, hand-written messages only. No bulk sending."],
+      "phone": ["conditional", "Do not call numbers marked with an asterisk in the directory (Art. 3 para. 1 lit. u UWG)."],
+      "in_person": ["ok", "Visits to business premises are usual practice. Leave when asked."],
+      "post": ["ok", "Addressed letters are generally allowed until the recipient objects."],
+      "sources": ["https://www.weka.ch/themen/datenschutz-und-it-recht/datenschutz-umsetzen/article/datenschutz-newsletter-rechtssicheres-e-mail-marketing-in-der-schweiz/"]
+    },
+    "GB": {
+      "email": ["conditional", "Allowed to companies and LLPs without consent. Sole traders and most partnerships need consent. Always offer an opt-out and keep a do-not-contact list."],
+      "linkedin": ["conditional", "Same split as email. Follow the platform rules."],
+      "phone": ["conditional", "Check the number against CTPS (companies) and TPS (sole traders, partnerships) first."],
+      "in_person": ["ok", "Visits to business premises are usual practice."],
+      "post": ["ok", "Generally allowed until the recipient objects."],
+      "sources": ["https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/"]
+    },
+    "FR": {
+      "email": ["conditional", "Allowed to professionals without consent if the offer relates to their job, they are told where the data comes from, and they can object easily."],
+      "linkedin": ["conditional", "Same conditions as email."],
+      "phone": ["check", "Not reviewed for business calls. Look up the current rule before calling."],
+      "in_person": ["ok", "Visits to business premises are usual practice."],
+      "post": ["ok", "Generally allowed until the recipient objects."],
+      "sources": ["https://cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel"]
+    },
+    "US": {
+      "email": ["conditional", "Allowed without consent, and business email is fully covered by CAN-SPAM: true sender and subject, postal address, working opt-out honoured within 10 business days. Some states have extra rules."],
+      "linkedin": ["conditional", "Follow the platform rules. No bulk sending."],
+      "phone": ["check", "Federal and state calling rules differ, mainly for mobile numbers and autodialers. Look up the state first."],
+      "in_person": ["ok", "Usual practice. Respect 'no soliciting' signs."],
+      "post": ["ok", "Generally allowed."],
+      "sources": ["https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"]
+    }
+  }
+}
